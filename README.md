@@ -349,4 +349,4 @@ For questions, issues, or contributions:
 
 ---
 
-**Built with ❤️ for the IP management community**
+**Built with ❤️ by Arhaan Girdhar
